@@ -1,11 +1,11 @@
 :root {
-  --color-bg: #0d0b12;
-  --color-surface: #141019;
-  --color-text: #ede9f3;
-  --color-text-muted: #9c93ab;
-  --color-accent: #c084fc;
+  --color-bg: #07080a;
+  --color-surface: #0f1013;
+  --color-text: #f1f5f9;
+  --color-text-muted: #475569;
+  --color-accent: #22d3ee;
   --color-highlight: #ef4444;
-  --color-border: #2a2333;
+  --color-border: #1a1d24;
   --font-mono:
     ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono",
     monospace;
@@ -24,7 +24,7 @@
   --color-surface: #ffffff;
   --color-text: #1c1625;
   --color-text-muted: #6b6478;
-  --color-accent: #7c3aed;
+  --color-accent: #0891b2;
   --color-highlight: #dc2626;
   --color-border: #ddd6e3;
 }
