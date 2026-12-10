@@ -61,12 +61,12 @@ export const projects = [
     },
   },
   {
-    title: "Fifinha",
-    url: "https://github.com/MatheusMW21/fifinha-app",
+    title: "Mata-Mata",
+    url: "https://matamata-app.vercel.app/",
     stack: ["React Native", "Expo", "Expo Router", "Zustand", "TypeScript"],
     description: {
-      pt: "App mobile para sorteio de times no EA FC entre amigos, com balanceamento por diferença máxima de overall, filtro de liga, modo Champions League com confrontos por rodada e histórico de sorteios da sessão.",
-      en: "Mobile app to randomly draw EA FC teams between friends, with balancing by max overall difference, league filter, Champions League bracket mode, and session draw history.",
+      pt: "App mobile para sorteio de times no EA FC entre amigos, com balanceamento por diferença máxima de overall, filtro de liga, modo Champions League com confrontos por rodada e histórico de sorteios da sessão. Em breve na Play Store.",
+      en: "Mobile app to randomly draw EA FC teams between friends, with balancing by max overall difference, league filter, Champions League bracket mode, and session draw history. Coming soon to the Play Store.",
     },
   },
   {
