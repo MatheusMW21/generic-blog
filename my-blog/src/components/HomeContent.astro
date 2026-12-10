@@ -122,6 +122,7 @@ const termUser    = `guest@matheuspinheiro.dev:~$`;
           <label for="cf-message">{t('contact_form_message')}</label>
           <textarea id="cf-message" name="message" required rows="4"></textarea>
         </div>
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
         <div class="form-actions">
           <button type="submit" class="form-submit">{t('contact_form_submit')}</button>
           <span class="form-status" aria-live="polite"></span>
